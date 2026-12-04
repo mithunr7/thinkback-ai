@@ -1,6 +1,7 @@
 # ThinkBack AI — Class 10 Math Tutor
 
 THE VIDEO LINK FOR THE DEMO - https://drive.google.com/file/d/15UJpwM3hRK3X_qWd5vU2r03Itg2qrTwO/view?usp=sharing
+
 **Understand your mistakes. Learn how to solve them.**
 
 ThinkBack AI is an interactive Class 10 mathematics tutoring and mistake-diagnosis application built on a **neuro-symbolic architecture**. A student uploads a photograph of a handwritten mathematics question and attempted solution; Gemini extracts the steps into structured expressions, the student verifies or corrects any uncertain handwriting at a confirmation gate, and a deterministic SymPy engine verifies every mathematical transition, localizes the earliest mistake, diagnoses the underlying misconception, and guides the student adaptively through progressive hints without prematurely revealing the final answer.
